@@ -36,7 +36,7 @@ I'm passionate about building modern mobile applications and learning backend de
 📫 Connect With Me
 
 - GitHub: "Dharamraj055" (https://github.com/Dharamraj055)
-- LinkedIn:https://www.linkedin.com/in/dharamraj3438
+- LinkedIn:https://www.linkedin.com/in/dharamraj055
 
 💡 Developer Mindset
 
